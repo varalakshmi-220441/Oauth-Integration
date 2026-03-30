@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+/* Watermark Requirement */
+body::before {
+    content: "GEMINI 3 FLASH"; /* Replace with your full name [cite: 16] */
+    position: fixed;
+    font-size: 6rem;
+    color: rgba(0, 0, 0, 0.05);
+    transform: rotate(-45deg);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    border: 2px solid #333;
+    padding: 10px;
+    margin-bottom: 20px;
+}
